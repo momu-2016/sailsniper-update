@@ -1,9 +1,7 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.1",
-  "release_notes": "1. 优化推特账号自动更新\n2. 祝老大测试成功！",
-  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.1/SailSniper-v1.0.1-darwin-arm64.zip",
-  "sha256": "09cc64dc5f967f34c71b98786f31e7f84a8b4a30e6b3cfbb31e2f037428b0e2d",
-  "file_size": 13468013,
-  "force_update": false
+  "latest_version": "v1.0.2",
+  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.2/SailSniper-v1.0.2-darwin-arm64.zip",
+  "file_size": 13467599,
+  "sha256": "9fadcde1ea9640048f7cd2cce49856d9b1255606243793036048da560cc048a9"
 }
