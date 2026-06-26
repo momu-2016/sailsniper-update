@@ -1,7 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.3",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.3-darwin-arm64.zip",
-  "file_size": 13468234,
-  "sha256": "b3c6d974bd05ac7938ceee3bec99a4bf430b9974de4b928369f99f7dd24706a1"
+  "latest_version": "v1.0.6",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.6-darwin-arm64.zip",
+  "file_size": 12950677,
+  "sha256": "92a41408e8816e53356aeabb4faa5b40cf42d9ac4f4a933cf12edd20de3cff40",
+  "release_notes": "修复 SOCKS5 代理带账号密码时连通性校验失败的问题\n新增客户端在线授权续费（登录页与 Token 账单页均可发起，无需更换授权码）\n登录请求携带平台标识，支持服务端按平台校验授权\n隐藏侧栏「关于」入口",
+  "force_update": false,
+  "min_version": ""
 }
