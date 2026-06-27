@@ -1,9 +1,9 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.7",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.7-darwin-arm64.zip",
-  "file_size": 12952018,
-  "sha256": "67a0767a57d3ff2c5a9db54b5c2295887831923d9e6c211ea581b6d26a9dc7b1",
+  "latest_version": "v1.0.9",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.9-darwin-arm64.zip",
+  "file_size": 12952737,
+  "sha256": "632244416478fc961d5f7326743a411771789fc504c53ad3febcb96546352e36",
   "release_notes": "改进 SOCKS5/HTTP 代理连通性检测：按协议分流探测，与 scraper 拨号方式对齐\n代理检测由 HEAD 改为 GET 并支持重试，减少 SOCKS 代理误报「连接失败」",
   "force_update": false,
   "min_version": ""

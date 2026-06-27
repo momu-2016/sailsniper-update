@@ -1,9 +1,9 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.7",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.7-windows-amd64.zip",
-  "file_size": 14152850,
-  "sha256": "8c94f898a0b9fc90501b5528305a8e03faa517f774b96ad5922a0e73c5f5c55b",
+  "latest_version": "v1.0.9",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.9-windows-amd64.zip",
+  "file_size": 14154273,
+  "sha256": "30cf7832f3491443167b068d21a020361c0d68393cb8917c327178fec497d197",
   "release_notes": "改进 SOCKS5/HTTP 代理连通性检测：按协议分流探测，与 scraper 拨号方式对齐\n代理检测由 HEAD 改为 GET 并支持重试，减少 SOCKS 代理误报「连接失败」",
   "force_update": false,
   "min_version": ""
