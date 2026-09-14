@@ -1,4 +1,4 @@
-# 新用户固定下载入口（始终指向最新版本）
-# 每次发版时由脚本自动更新版本号
-/download/mac    /SailSniper-v1.0.9-darwin-arm64.zip    302
-/download/win    /SailSniper-v1.0.9-windows-amd64.zip   302
+# 新用户固定下载入口（完整安装包，含指纹浏览器）；由 scripts/发布/发布客户端/内部/release-cloud.sh 自动改写
+/download/mac          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.16/SailSniper-mac.zip    302
+/download/mac-inter    https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.16/SailSniper-mac-inter.zip     302
+/download/win          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.16/SailSniper-win.zip   302

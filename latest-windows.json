@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.9",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-v1.0.9-windows-amd64.zip",
-  "file_size": 14154273,
-  "sha256": "30cf7832f3491443167b068d21a020361c0d68393cb8917c327178fec497d197",
-  "release_notes": "改进 SOCKS5/HTTP 代理连通性检测：按协议分流探测，与 scraper 拨号方式对齐\n代理检测由 HEAD 改为 GET 并支持重试，减少 SOCKS 代理误报「连接失败」",
+  "latest_version": "v1.0.16",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.16-windows-amd64-update.zip",
+  "file_size": 22793497,
+  "sha256": "42d02128906e69574524810f0994f6661328ba8d2c2e4fdfcafa33b1a05f8193",
+  "release_notes": "登录后会弹出在线更新；可按购买的业务平台定向推送，互不影响\n新增 Reddit 社区洞察与参与引擎\n新增 Mac Intel 芯片版（不含内置指纹浏览器，使用本机 Brave）\n修复 Mac 安装包被系统提示「已损坏」的问题\n所有删除操作增加二次确认，社区支持 30 天内恢复",
   "force_update": false,
   "min_version": ""
 }
