@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.17",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.17-windows-amd64-update.zip",
-  "file_size": 22792335,
-  "sha256": "e29c81f3bb5963c7a37520757ce53a47711f92d05be78a7bea14c8f9d334347d",
-  "release_notes": "打开浏览器时不再同时清理缓存，避免窗口卡顿",
+  "latest_version": "v1.0.18",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.18-windows-amd64-update.zip",
+  "file_size": 23147882,
+  "sha256": "e433830b155e9e96346a3c808ec4c8c7ac9d93d8a9aee400c350db8d671727eb",
+  "release_notes": "修复声量引擎高分帖子不自动生成回复草稿的问题\n优化 Facebook、Instagram、TikTok、Reddit、YouTube 搜索、互动与私信同步稳定性\n新增代理连通性与出口地区检测，优化账号安全保护策略减少误报停机\n优化多平台工作台、账号校准指引与消息中心使用体验",
   "force_update": false,
   "min_version": ""
 }
