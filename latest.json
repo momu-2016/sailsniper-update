@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.18",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.18-darwin-arm64-update.zip",
-  "file_size": 21412738,
-  "sha256": "a5186088e947e409938990386ebda51e814bdd5d46fa93bd22485778340ff831",
-  "release_notes": "修复声量引擎高分帖子不自动生成回复草稿的问题\n优化 Facebook、Instagram、TikTok、Reddit、YouTube 搜索、互动与私信同步稳定性\n新增代理连通性与出口地区检测，优化账号安全保护策略减少误报停机\n优化多平台工作台、账号校准指引与消息中心使用体验",
+  "latest_version": "v1.0.19",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.19-darwin-arm64-update.zip",
+  "file_size": 21416256,
+  "sha256": "676e69eaee4d16af698d401687658648c28eeaba5607e82f45bcee6e361d1fab",
+  "release_notes": "修复 YouTube 评论与二级回复在部分界面下无法自动定位或打开回复框的问题\n修复 X（Twitter）自动回复时与日常养号浏览冲突及发送确认超时的问题\n修复 X（Twitter）在中文等多语言界面下搜索无结果时等待超时的问题",
   "force_update": false,
   "min_version": ""
 }
