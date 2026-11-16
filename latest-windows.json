@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.19",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.19-windows-amd64-update.zip",
-  "file_size": 23148070,
-  "sha256": "ef8370755bd565b37eccc0827f2f43c52477b74c654fcb64e97f1296cc39be8d",
-  "release_notes": "修复 YouTube 评论与二级回复在部分界面下无法自动定位或打开回复框的问题\n修复 X（Twitter）自动回复时与日常养号浏览冲突及发送确认超时的问题\n修复 X（Twitter）在中文等多语言界面下搜索无结果时等待超时的问题",
+  "latest_version": "v1.0.20",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.20-windows-amd64-update.zip",
+  "file_size": 23164233,
+  "sha256": "618076d7031142b651bb6b2dc96d46a8a831aadd6f933b7b4d26ba3010400441",
+  "release_notes": "新增各平台页面变动云端自动修复能力，平台改版后无需等待软件升级即可快速恢复\n优化自动回复稳定性，浏览器页面元素未命中时支持自动切换备用通道继续发送\n新增平台规则连续异常自动监测与后台实时告警",
   "force_update": false,
   "min_version": ""
 }
