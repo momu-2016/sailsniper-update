@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.21",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.21-windows-amd64-update.zip",
-  "file_size": 23158233,
-  "sha256": "bf5eab772c027ee359d1df6e7583e9cfc42f53cb7b336af5709b7e7e7608a0cb",
-  "release_notes": "修复意图引擎历史待回复线索被搜索时间范围误拦截、导致不执行回复的问题\n优化无待回复内容时的检查间隔与右下角状态提示，抓取到新线索后可更快衔接回复\n修复首次打开产品或项目配置抽屉时界面排版错乱的问题",
+  "latest_version": "v1.0.22",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.22-windows-amd64-update.zip",
+  "file_size": 23177429,
+  "sha256": "e0ffc0325eea9d88c1cd1da5480af8a55845e392c185ffa4f9af2350d8e71b6e",
+  "release_notes": "修复 X（Twitter）、YouTube、TikTok、Reddit、Instagram、Facebook 自动留言与评论回复在多标签页切换或日常养号同时运行时偶发中断、停留在编辑框的问题\n增强全平台发送结果核验，确保每条评论真实发出后再计入已完成，未发成功时明确提示原因并快速重试，避免误跳过或重复扣减额度\n优化右下角运行状态卡片与待回复线索列表实时刷新体验",
   "force_update": false,
   "min_version": ""
 }
