@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.20",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.20-darwin-arm64-update.zip",
-  "file_size": 21428892,
-  "sha256": "26f4ba119e6d83a1e6a1a541694897c1d9c67cab802b3825e0fce02e90bffd06",
-  "release_notes": "新增各平台页面变动云端自动修复能力，平台改版后无需等待软件升级即可快速恢复\n优化自动回复稳定性，浏览器页面元素未命中时支持自动切换备用通道继续发送\n新增平台规则连续异常自动监测与后台实时告警",
+  "latest_version": "v1.0.21",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.21-darwin-arm64-update.zip",
+  "file_size": 21424407,
+  "sha256": "1a90a13cdd2a6344e6bd583c1ecc202bb12f9c335b2ec73f8ed813e7eb7e145c",
+  "release_notes": "修复意图引擎历史待回复线索被搜索时间范围误拦截、导致不执行回复的问题\n优化无待回复内容时的检查间隔与右下角状态提示，抓取到新线索后可更快衔接回复\n修复首次打开产品或项目配置抽屉时界面排版错乱的问题",
   "force_update": false,
   "min_version": ""
 }
