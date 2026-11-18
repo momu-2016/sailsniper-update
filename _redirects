@@ -1,4 +1,4 @@
 # 新用户固定下载入口（完整安装包，含指纹浏览器）；由 scripts/发布/发布客户端/内部/release-cloud.sh 自动改写
-/download/mac          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.23/SailSniper-mac.zip    302
-/download/mac-inter    https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.23/SailSniper-mac-inter.zip     302
-/download/win          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.23/SailSniper-win.zip   302
+/download/mac          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.24/SailSniper-mac.zip    302
+/download/mac-inter    https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.24/SailSniper-mac-inter.zip     302
+/download/win          https://github.com/momu-2016/sailsniper-update/releases/download/v1.0.24/SailSniper-win.zip   302

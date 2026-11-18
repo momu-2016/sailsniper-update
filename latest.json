@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.23",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.23-darwin-arm64-update.zip",
-  "file_size": 21473333,
-  "sha256": "65e55b98f41e5df72c8e11312c1d16c307c5e46c198cbb50bf558d438d8bf367",
-  "release_notes": "优化后台与窗口最小化运行时的任务稳定性，挂机期间无需保持窗口置顶也能持续完成搜索与评论回复\n增强多账号轮换容错能力，单个账号登录过期时自动切换至其他可用账号继续执行，不中断整体任务\n修复 X（Twitter）、YouTube、TikTok、Instagram、Facebook、Reddit 在中文及多语言浏览器界面下偶发无法定位搜索结果或评论回复按钮的问题\n修复 Reddit 添加大小写混合的社区名称时偶发抓取不到帖子的问题",
+  "latest_version": "v1.0.24",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.24-darwin-arm64-update.zip",
+  "file_size": 21482615,
+  "sha256": "d021463e006349ae2263c1883c17fd96b80e72541781235e6d8967974df45e63",
+  "release_notes": "修复 YouTube 回复藏得较深的评论（需要翻很多页才能找到的评论、楼中楼）时提示失败的问题\n原帖或原评论已被删除、帖子已锁定或归档时，自动跳过并接着回复下一条，不再反复重试卡住队列\nX（Twitter）、YouTube、TikTok、Instagram、Facebook、Reddit 的失败提示统一改为简明中文，不再显示英文代码\n修复 Reddit 新版评论框偶发「内容已填写但发不出去」的问题\n提升窗口在后台或被遮挡时各平台找到评论框并发送的成功率",
   "force_update": false,
   "min_version": ""
 }
