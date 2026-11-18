@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.22",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.22-darwin-arm64-update.zip",
-  "file_size": 21444499,
-  "sha256": "a4124f9dfbbc461ac2d063a0de28cd7de902ad0cdbabaf28ec28dc1cf7aa894d",
-  "release_notes": "修复 X（Twitter）、YouTube、TikTok、Reddit、Instagram、Facebook 自动留言与评论回复在多标签页切换或日常养号同时运行时偶发中断、停留在编辑框的问题\n增强全平台发送结果核验，确保每条评论真实发出后再计入已完成，未发成功时明确提示原因并快速重试，避免误跳过或重复扣减额度\n优化右下角运行状态卡片与待回复线索列表实时刷新体验",
+  "latest_version": "v1.0.23",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.23-darwin-arm64-update.zip",
+  "file_size": 21473333,
+  "sha256": "65e55b98f41e5df72c8e11312c1d16c307c5e46c198cbb50bf558d438d8bf367",
+  "release_notes": "优化后台与窗口最小化运行时的任务稳定性，挂机期间无需保持窗口置顶也能持续完成搜索与评论回复\n增强多账号轮换容错能力，单个账号登录过期时自动切换至其他可用账号继续执行，不中断整体任务\n修复 X（Twitter）、YouTube、TikTok、Instagram、Facebook、Reddit 在中文及多语言浏览器界面下偶发无法定位搜索结果或评论回复按钮的问题\n修复 Reddit 添加大小写混合的社区名称时偶发抓取不到帖子的问题",
   "force_update": false,
   "min_version": ""
 }

@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "v1.0.22",
-  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.22-windows-amd64-update.zip",
-  "file_size": 23177429,
-  "sha256": "e0ffc0325eea9d88c1cd1da5480af8a55845e392c185ffa4f9af2350d8e71b6e",
-  "release_notes": "修复 X（Twitter）、YouTube、TikTok、Reddit、Instagram、Facebook 自动留言与评论回复在多标签页切换或日常养号同时运行时偶发中断、停留在编辑框的问题\n增强全平台发送结果核验，确保每条评论真实发出后再计入已完成，未发成功时明确提示原因并快速重试，避免误跳过或重复扣减额度\n优化右下角运行状态卡片与待回复线索列表实时刷新体验",
+  "latest_version": "v1.0.23",
+  "download_url": "https://sailsniper-update.pages.dev/SailSniper-Shell-v1.0.23-windows-amd64-update.zip",
+  "file_size": 23208927,
+  "sha256": "f15e13118e0ff58fcadfe47f7bccecf2a128e68ac1d74818fc304b48fe516380",
+  "release_notes": "优化后台与窗口最小化运行时的任务稳定性，挂机期间无需保持窗口置顶也能持续完成搜索与评论回复\n增强多账号轮换容错能力，单个账号登录过期时自动切换至其他可用账号继续执行，不中断整体任务\n修复 X（Twitter）、YouTube、TikTok、Instagram、Facebook、Reddit 在中文及多语言浏览器界面下偶发无法定位搜索结果或评论回复按钮的问题\n修复 Reddit 添加大小写混合的社区名称时偶发抓取不到帖子的问题",
   "force_update": false,
   "min_version": ""
 }
