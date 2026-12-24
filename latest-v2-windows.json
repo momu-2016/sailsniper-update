@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "2.0.2",
-  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-Shell-v2.0.2-windows-amd64-update.zip",
-  "file_size": 30437789,
-  "sha256": "91a697b2afaa9cb4d11b1b1108f0b3a3b1b3766419cec08b8050007559937775",
-  "release_notes": "修复国内网络直连在线更新与内置浏览器下载偶发卡在 0% 无响应的问题，新增下载断流超时自动重连与完整度校验\n优化更新弹窗文件大小与实时下载百分比展示，未预设包体大小时自动按真实下载大小实时更新进度",
+  "latest_version": "2.0.3",
+  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.3/SailSniper-Shell-v2.0.3-windows-amd64-update.zip",
+  "file_size": 30438250,
+  "sha256": "fe85c87bd42078cb78421b54e6100b2c2d44de01ce348205ca4b969e60227372",
+  "release_notes": "彻底修复国内直连环境在线更新与内置浏览器下载的 TLS 协议协商冲突与 0% 卡顿问题，支持断流自动重连、完整度校验及动态真实下载进度显示",
   "force_update": false,
   "min_version": ""
 }

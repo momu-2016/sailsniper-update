@@ -1,10 +1,10 @@
 {
   "has_update": true,
-  "latest_version": "2.0.2",
-  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-Shell-v2.0.2-darwin-arm64-update.zip",
-  "file_size": 28148797,
-  "sha256": "66a47151140c2a9d49fbe7032174c360f162d5589f76fbcae7b4255d98e9044f",
-  "release_notes": "修复国内网络直连在线更新与内置浏览器下载偶发卡在 0% 无响应的问题，新增下载断流超时自动重连与完整度校验\n优化更新弹窗文件大小与实时下载百分比展示，未预设包体大小时自动按真实下载大小实时更新进度",
+  "latest_version": "2.0.3",
+  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.3/SailSniper-Shell-v2.0.3-darwin-arm64-update.zip",
+  "file_size": 28148057,
+  "sha256": "b7ddcbfd72a37118f00d0a8069d41c9064dfc47592112d7c15fe101667423602",
+  "release_notes": "彻底修复国内直连环境在线更新与内置浏览器下载的 TLS 协议协商冲突与 0% 卡顿问题，支持断流自动重连、完整度校验及动态真实下载进度显示",
   "force_update": false,
   "min_version": ""
 }
