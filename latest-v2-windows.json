@@ -1,0 +1,10 @@
+{
+  "has_update": true,
+  "latest_version": "2.0.1",
+  "download_url": "https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-Shell-v2.0.1-windows-amd64-update.zip",
+  "file_size": 30435126,
+  "sha256": "41e6b2dc01dd833be97308a491b6dc2af28045321706c8974b0320836f92f7e8",
+  "release_notes": "新增纯本地加密跨设备数据迁移：在「系统设置 → 数据迁移」可将账号、策略与任务、代理、素材、分区 Cookie 及站点本地存储端到端加密打包（全程不上传云端），新电脑输入 12 位迁移码即可一键恢复并免二次登录直落工作台\n优化 Windows 10/11 无边框窗口 15px 平滑抗锯齿圆角与桌面小领航员浮层隔离，修复暗色模式下弹窗与迁移页局部样式异常\n优化登录重登稳定性与跨机回环代理防护：修复同进程重登偶发卡死，迁入或打开未启动的本机代理（如 127.0.0.1）时自动暂缓后台守护并给出清晰提示，杜绝误报与账号误熔断\n修复精简升级包与增量更新后扩展目录定位兼容问题，确保升级后内置指纹浏览器与助手稳定启动",
+  "force_update": false,
+  "min_version": ""
+}
