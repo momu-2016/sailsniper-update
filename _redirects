@@ -1,7 +1,7 @@
-# 新用户固定下载入口（完整安装包）；由发布流程自动生成（指向 v2.0.1 稳定版）
-/download/mac          https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-mac.zip    302
-/download/mac-inter    https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-mac-inter.zip     302
-/download/win          https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-win.zip   302
-/download/v2/mac       https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-mac.zip    302
-/download/v2/mac-inter https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-mac-inter.zip     302
-/download/v2/win       https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.1/SailSniper-win.zip   302
+# 新用户固定下载入口（完整安装包）；由发布流程自动生成（指向 v2.0.2 稳定版）
+/download/mac          https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-mac.zip    302
+/download/mac-inter    https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-mac-inter.zip     302
+/download/win          https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-win.zip   302
+/download/v2/mac       https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-mac.zip    302
+/download/v2/mac-inter https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-mac-inter.zip     302
+/download/v2/win       https://github.com/momu-2016/sailsniper-update/releases/download/v2.0.2/SailSniper-win.zip   302
